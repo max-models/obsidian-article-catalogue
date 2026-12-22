@@ -10,6 +10,8 @@ Nextcloud folder) to keep the vault small. Write your own notes directly in it: 
 properties. An [Obsidian Base](https://obsidian.md/help/bases) gives sortable
 tables of all articles and of the articles you don't have the PDF for yet.
 
+Documentation: <https://max-models.github.io/obsidian-article-catalogue/>.
+
 ## Installation
 
 ```
