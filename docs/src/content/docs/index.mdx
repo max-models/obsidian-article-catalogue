@@ -1,0 +1,38 @@
+---
+title: obsidian-article-catalogue
+description: Generate an Obsidian article catalogue from your BibTeX file.
+template: splash
+hero:
+  tagline: One note per .bib entry in your Obsidian vault, with metadata, a PDF preview and the BibTeX entry, and your own notes kept on every rebuild.
+  actions:
+    - text: Get started
+      link: /obsidian-article-catalogue/getting-started/installation/
+      icon: right-arrow
+    - text: View on GitHub
+      link: https://github.com/max-models/obsidian-article-catalogue
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+```bash
+uv pip install "git+https://github.com/max-models/obsidian-article-catalogue"
+```
+
+<CardGrid>
+  <Card title="Build" icon="document">Turn every entry of a BibTeX file into an article note with properties, a preview, the PDF and the BibTeX entry.</Card>
+  <Card title="Add" icon="rocket">Fetch the BibTeX entry from a DOI or arXiv id found in a PDF, store the PDF and update the catalogue.</Card>
+  <Card title="Keep your notes" icon="pencil">Rebuilding updates only the properties that come from the .bib file; your body, tags and own properties stay.</Card>
+</CardGrid>
+
+## Start here
+
+<CardGrid>
+  <LinkCard title="Installation" href="/obsidian-article-catalogue/getting-started/installation/" description="Install obscat with uv and check the command." />
+  <LinkCard title="Quickstart" href="/obsidian-article-catalogue/getting-started/quickstart/" description="Configure a vault, build a catalogue from a small .bib file and inspect a note." />
+  <LinkCard title="Catalogue and notes" href="/obsidian-article-catalogue/usage/catalogue/" description="Configuration, the vault layout, managed properties and rebuild behaviour." />
+  <LinkCard title="BibTeX warnings" href="/obsidian-article-catalogue/usage/bib-warnings/" description="How parsing warnings are reported without failing the build, and what is an error." />
+  <LinkCard title="Previews and PDFs" href="/obsidian-article-catalogue/usage/previews-and-pdfs/" description="Preview collages, PDFs outside the vault and moving them." />
+  <LinkCard title="API reference" href="/obsidian-article-catalogue/api/obscat/" description="Generated from the docstrings." />
+</CardGrid>

@@ -1,0 +1,35 @@
+name: Docs
+
+# The Astro + Starlight site in docs/, built on every push and pull request with the shared
+# workflow of max-models/maxpages; deployed to GitHub Pages from main.
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docs:
+    uses: max-models/maxpages/.github/workflows/docs.yml@v0
+    with:
+      notebooks: false
+      deploy-branch: main
+      smoke-paths: |
+        getting-started/installation/index.html
+        getting-started/quickstart/index.html
+        usage/catalogue/index.html
+        usage/adding-articles/index.html
+        usage/previews-and-pdfs/index.html
+        usage/bib-warnings/index.html
+        api/obscat/index.html
